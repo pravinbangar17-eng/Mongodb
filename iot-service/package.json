@@ -1,0 +1,12 @@
+{
+  "name": "iot-service",
+  "version": "1.0.0",
+  "description": "Simulation for Arduino Traffic Light Controller",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
